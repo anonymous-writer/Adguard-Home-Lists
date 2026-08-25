@@ -30,3 +30,4 @@
 @@||disney.my.sentry.io^$important
 @@||ota.lokalise.co^$important
 @@||rossmann-cdn.bloomreach.co^$important
+@@|litv.ard.de^$important
