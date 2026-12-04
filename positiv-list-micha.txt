@@ -10,7 +10,6 @@
 ## For Liebscher & Brachtuebungen
 @@||hubspotlinks.com
 @@||www.google-analytics.com
-## https://github.com/danilo-tecnosys/adguard-home-homelist/blob/main/whitelist/whitelist.txt
 ## Für Magenta TV:
 # @@||telekom.de^
 # @@||magenta-tv.de^
